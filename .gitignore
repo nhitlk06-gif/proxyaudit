@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# LaTeX aux
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.synctex.gz
+paper/*.toc
+
+# Generated artifacts (kept out of git; regenerate with scripts/run_synth.py)
+results/*.json
+results/*.csv
+figures/*.png
+!results/.gitkeep
+!figures/.gitkeep
+
+# Data (licensed, never committed)
+data/
+*.npy
+*.parquet
+
+# OS
+.DS_Store
